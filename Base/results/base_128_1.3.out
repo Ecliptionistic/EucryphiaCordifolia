@@ -1,0 +1,49 @@
+Sender: LSF System <lsfadmin@polus-c2-ib.bmc.hpc.cs.msu.ru>
+Subject: Job 1661142: <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:15;#BSUB -o results/base_128_1.3.out;#BSUB -e logs/base_128_1.3.err;OMP_NUM_THREADS=1 mpiexec wb 128 1 0.01> in cluster <MSUCluster> Done
+
+Job <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:15;#BSUB -o results/base_128_1.3.out;#BSUB -e logs/base_128_1.3.err;OMP_NUM_THREADS=1 mpiexec wb 128 1 0.01> was submitted from host <polus-ib.bmc.hpc.cs.msu.ru> by user <edu-cmc-skmodel26-620-03> in cluster <MSUCluster> at Wed Dec 16 10:55:48 2026
+Job was executed on host(s) <polus-c2-ib.bmc.hpc.cs.msu.ru>, in queue <short>, as user <edu-cmc-skmodel26-620-03> in cluster <MSUCluster> at Wed Dec 16 10:55:49 2026
+</home_edu/edu-cmc-skmodel26-620/edu-cmc-skmodel26-620-03> was used as the home directory.
+</home_edu/edu-cmc-skmodel26-620/edu-cmc-skmodel26-620-03/Base> was used as the working directory.
+Started at Wed Dec 16 10:55:49 2026
+Terminated at Wed Dec 16 10:55:59 2026
+Results reported at Wed Dec 16 10:55:59 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #
+source /polusfs/setenv/setup.SMPI
+#BSUB -n 1
+#BSUB -W 00:15
+#BSUB -o results/base_128_1.3.out
+#BSUB -e logs/base_128_1.3.err
+OMP_NUM_THREADS=1 mpiexec wb 128 1 0.01
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   5.55 sec.
+    Max Memory :                                 85 MB
+    Average Memory :                             57.00 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              5
+    Max Threads :                                10
+    Run time :                                   8 sec.
+    Turnaround time :                            11 sec.
+
+The output (if any) follows:
+
+0^128^1^4.948736772^4.947083614
+
+
+PS:
+
+Read file <logs/base_128_1.3.err> for stderr output of this job.
+

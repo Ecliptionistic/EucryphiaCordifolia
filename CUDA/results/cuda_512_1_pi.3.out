@@ -1,0 +1,171 @@
+Sender: LSF System <lsfadmin@polus-c4-ib.bmc.hpc.cs.msu.ru>
+Subject: Job 1661650: <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:15;#BSUB -gpu "num=1:mode=exclusive_process";#BSUB -o results/cuda_512_1_pi.3.out;#BSUB -e logs/cuda_512_1_pi.3.err;OMP_NUM_THREADS=1 mpiexec wcuda 512 pi 0.01> in cluster <MSUCluster> Exited
+
+Job <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:15;#BSUB -gpu "num=1:mode=exclusive_process";#BSUB -o results/cuda_512_1_pi.3.out;#BSUB -e logs/cuda_512_1_pi.3.err;OMP_NUM_THREADS=1 mpiexec wcuda 512 pi 0.01> was submitted from host <polus-ib.bmc.hpc.cs.msu.ru> by user <edu-cmc-skmodel26-620-03> in cluster <MSUCluster> at Wed Dec 16 11:51:05 2026
+Job was executed on host(s) <polus-c4-ib.bmc.hpc.cs.msu.ru>, in queue <short>, as user <edu-cmc-skmodel26-620-03> in cluster <MSUCluster> at Wed Dec 16 12:04:18 2026
+</home_edu/edu-cmc-skmodel26-620/edu-cmc-skmodel26-620-03> was used as the home directory.
+</home_edu/edu-cmc-skmodel26-620/edu-cmc-skmodel26-620-03/CUDA> was used as the working directory.
+Started at Wed Dec 16 12:04:18 2026
+Terminated at Wed Dec 16 12:04:21 2026
+Results reported at Wed Dec 16 12:04:21 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #
+source /polusfs/setenv/setup.SMPI
+#BSUB -n 1
+#BSUB -W 00:15
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -o results/cuda_512_1_pi.3.out
+#BSUB -e logs/cuda_512_1_pi.3.err
+OMP_NUM_THREADS=1 mpiexec wcuda 512 pi 0.01
+
+------------------------------------------------------------
+
+Exited with exit code 127.
+
+Resource usage summary:
+
+    CPU time :                                   0.26 sec.
+    Max Memory :                                 14 MB
+    Average Memory :                             9.67 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              4
+    Max Threads :                                6
+    Run time :                                   2 sec.
+    Turnaround time :                            796 sec.
+
+The output (if any) follows:
+
+-------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code.. Per user-direction, the job has been aborted.
+-------------------------------------------------------
+--------------------------------------------------------------------------
+mpiexec detected that one or more processes exited with non-zero status, thus causing
+the job to be terminated. The first process to do so was:
+
+  Process name: [[14500,1],0]
+  Exit code:    127
+--------------------------------------------------------------------------
+
+
+PS:
+
+Read file <logs/cuda_512_1_pi.3.err> for stderr output of this job.
+
+Sender: LSF System <lsfadmin@polus-c3-ib.bmc.hpc.cs.msu.ru>
+Subject: Job 1661893: <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:15;#BSUB -gpu "num=1:mode=exclusive_process";#BSUB -o results/cuda_512_1_pi.3.out;#BSUB -e logs/cuda_512_1_pi.3.err;OMP_NUM_THREADS=1 mpiexec wcuda 512 pi 0.01> in cluster <MSUCluster> Exited
+
+Job <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:15;#BSUB -gpu "num=1:mode=exclusive_process";#BSUB -o results/cuda_512_1_pi.3.out;#BSUB -e logs/cuda_512_1_pi.3.err;OMP_NUM_THREADS=1 mpiexec wcuda 512 pi 0.01> was submitted from host <polus-ib.bmc.hpc.cs.msu.ru> by user <edu-cmc-skmodel26-620-03> in cluster <MSUCluster> at Wed Dec 16 13:16:18 2026
+Job was executed on host(s) <polus-c3-ib.bmc.hpc.cs.msu.ru>, in queue <short>, as user <edu-cmc-skmodel26-620-03> in cluster <MSUCluster> at Wed Dec 16 13:19:24 2026
+</home_edu/edu-cmc-skmodel26-620/edu-cmc-skmodel26-620-03> was used as the home directory.
+</home_edu/edu-cmc-skmodel26-620/edu-cmc-skmodel26-620-03/CUDA> was used as the working directory.
+Started at Wed Dec 16 13:19:24 2026
+Terminated at Wed Dec 16 13:19:27 2026
+Results reported at Wed Dec 16 13:19:27 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #
+source /polusfs/setenv/setup.SMPI
+#BSUB -n 1
+#BSUB -W 00:15
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -o results/cuda_512_1_pi.3.out
+#BSUB -e logs/cuda_512_1_pi.3.err
+OMP_NUM_THREADS=1 mpiexec wcuda 512 pi 0.01
+
+------------------------------------------------------------
+
+Exited with exit code 127.
+
+Resource usage summary:
+
+    CPU time :                                   0.32 sec.
+    Max Memory :                                 2 MB
+    Average Memory :                             1.33 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              1
+    Max Threads :                                1
+    Run time :                                   2 sec.
+    Turnaround time :                            189 sec.
+
+The output (if any) follows:
+
+-------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code.. Per user-direction, the job has been aborted.
+-------------------------------------------------------
+--------------------------------------------------------------------------
+mpiexec detected that one or more processes exited with non-zero status, thus causing
+the job to be terminated. The first process to do so was:
+
+  Process name: [[57521,1],0]
+  Exit code:    127
+--------------------------------------------------------------------------
+
+
+PS:
+
+Read file <logs/cuda_512_1_pi.3.err> for stderr output of this job.
+
+Sender: LSF System <lsfadmin@polus-c3-ib.bmc.hpc.cs.msu.ru>
+Subject: Job 1662600: <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:15;#BSUB -gpu "num=1:mode=exclusive_process";#BSUB -o results/cuda_512_1_pi.3.out;#BSUB -e logs/cuda_512_1_pi.3.err;OMP_NUM_THREADS=1 mpiexec wcuda 512 pi 0.01> in cluster <MSUCluster> Done
+
+Job <# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #;source /polusfs/setenv/setup.SMPI;#BSUB -n 1;#BSUB -W 00:15;#BSUB -gpu "num=1:mode=exclusive_process";#BSUB -o results/cuda_512_1_pi.3.out;#BSUB -e logs/cuda_512_1_pi.3.err;OMP_NUM_THREADS=1 mpiexec wcuda 512 pi 0.01> was submitted from host <polus-ib.bmc.hpc.cs.msu.ru> by user <edu-cmc-skmodel26-620-03> in cluster <MSUCluster> at Wed Dec 16 15:10:52 2026
+Job was executed on host(s) <polus-c3-ib.bmc.hpc.cs.msu.ru>, in queue <short>, as user <edu-cmc-skmodel26-620-03> in cluster <MSUCluster> at Wed Dec 16 15:11:27 2026
+</home_edu/edu-cmc-skmodel26-620/edu-cmc-skmodel26-620-03> was used as the home directory.
+</home_edu/edu-cmc-skmodel26-620/edu-cmc-skmodel26-620-03/CUDA> was used as the working directory.
+Started at Wed Dec 16 15:11:27 2026
+Terminated at Wed Dec 16 15:11:33 2026
+Results reported at Wed Dec 16 15:11:33 2026
+
+Your job looked like:
+
+------------------------------------------------------------
+# LSBATCH: User input
+# this file was automaticly created by mpisubmit.pl script for edu-cmc-skmodel26-620-03 #
+source /polusfs/setenv/setup.SMPI
+#BSUB -n 1
+#BSUB -W 00:15
+#BSUB -gpu "num=1:mode=exclusive_process"
+#BSUB -o results/cuda_512_1_pi.3.out
+#BSUB -e logs/cuda_512_1_pi.3.err
+OMP_NUM_THREADS=1 mpiexec wcuda 512 pi 0.01
+
+------------------------------------------------------------
+
+Successfully completed.
+
+Resource usage summary:
+
+    CPU time :                                   3.58 sec.
+    Max Memory :                                 78 MB
+    Average Memory :                             52.67 MB
+    Total Requested Memory :                     -
+    Delta Memory :                               -
+    Max Swap :                                   -
+    Max Processes :                              5
+    Max Threads :                                14
+    Run time :                                   6 sec.
+    Turnaround time :                            41 sec.
+
+The output (if any) follows:
+
+procs^N^L^total^loop^kernel^err^pack^d2h^mpi^h2d^unpack^full_d2h^full_h2d^init^finalize^max_err
+1^512^pi^3.157699110^2.455052007^0.172670018^0.167427568^0.004790198^0.009647887^0.000095570^0.000000000^0.000000000^0.832281526^1.267936248^0.560012238^0.126956344^4.61222283e-10
+
+
+PS:
+
+Read file <logs/cuda_512_1_pi.3.err> for stderr output of this job.
+

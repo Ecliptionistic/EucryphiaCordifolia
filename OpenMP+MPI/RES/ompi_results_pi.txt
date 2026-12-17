@@ -1,0 +1,169 @@
+couldn't read file "/usr/lib64/Modules/libexec/modulecmd.tcl": no such file or directory
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^128^pi^1.406141941^1.349008543^1.342688378^0.006283412^0.000025013^0.056680592^7.52001006e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^128^pi^1.400057319^1.343468654^1.337379688^0.006055537^0.000023618^0.056171396^7.52001006e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^128^pi^1.417767683^1.359986154^1.353901571^0.006053796^0.000021685^0.057428883^7.52001006e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^128^pi^1.404918130^1.346610036^1.340438845^0.006138076^0.000021791^0.057921121^7.52001006e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^128^pi^0.687240252^0.658333388^0.654875091^0.003406852^0.000032546^0.028439792^7.52001006e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^128^pi^0.686926289^0.658092241^0.654642842^0.003406116^0.000027917^0.028316481^7.52001006e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^128^pi^0.686729731^0.657594486^0.654192607^0.003353721^0.000030481^0.028593928^7.52001006e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^128^pi^0.686580085^0.657851151^0.654396591^0.003410948^0.000028220^0.028215153^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^128^pi^0.348090022^0.333205936^0.327611258^0.001399470^0.011395170^0.014374908^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^128^pi^0.350116167^0.335171442^0.328721740^0.001409408^0.013377130^0.014406799^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^128^pi^0.349029921^0.334100676^0.328010737^0.001397502^0.012083944^0.014391610^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^128^pi^0.349434036^0.334569838^0.327900834^0.001409294^0.011166297^0.014350556^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^128^pi^0.178263046^0.170109208^0.166367703^0.000929880^0.010156601^0.007371176^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^128^pi^0.178757622^0.170584143^0.166175840^0.000981856^0.010213485^0.007386293^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^128^pi^0.177391370^0.169204973^0.165494080^0.000932516^0.009478839^0.007439412^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^128^pi^0.178904668^0.170370585^0.166695337^0.000912859^0.010160509^0.007568681^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^128^pi^0.090769134^0.086418526^0.083830825^0.000945001^0.006966656^0.003882732^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^128^pi^0.091416771^0.087037909^0.084353769^0.000962924^0.008016922^0.003919451^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^128^pi^0.091000566^0.086657483^0.084010223^0.000944638^0.007627935^0.003903507^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^128^pi^0.091256219^0.086949751^0.084220231^0.000955049^0.007841346^0.003930433^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^128^pi^0.062869386^0.059065727^0.056541061^0.000799661^0.005898423^0.002753713^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^128^pi^0.062690375^0.059559036^0.056736830^0.000777829^0.007320316^0.002788746^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^128^pi^0.061763031^0.058785970^0.056582314^0.000776009^0.006365679^0.002659099^7.52001006e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^128^pi^0.063581145^0.060128890^0.057855094^0.000782228^0.008128904^0.002834614^7.52001006e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^256^pi^11.355016128^10.902257313^10.865621223^0.036581715^0.000037944^0.451865468^1.87300142e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^256^pi^11.318049976^10.866547611^10.829674970^0.036819754^0.000037276^0.450610566^1.87300142e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^256^pi^11.335094897^10.879662713^10.843124951^0.036485619^0.000035342^0.454531107^1.87300142e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^256^pi^11.320759635^10.869449279^10.832410369^0.036982435^0.000040635^0.450393765^1.87300142e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^256^pi^5.523946207^5.299005717^5.282255782^0.016652598^0.000075769^0.223882943^1.87300142e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^256^pi^5.521777538^5.297319985^5.280370482^0.016861680^0.000068090^0.223426221^1.87300142e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^256^pi^5.528181987^5.303334506^5.286561922^0.016679944^0.000074267^0.223812109^1.87300142e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^256^pi^5.527233202^5.302912759^5.285944522^0.016877803^0.000071427^0.223280343^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^256^pi^2.810589617^2.696259138^2.678203460^0.010455008^0.107601230^0.113482090^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^256^pi^2.809234058^2.694819579^2.676603911^0.010196648^0.096870911^0.113516858^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^256^pi^2.810156392^2.695865548^2.678334469^0.010217865^0.101125069^0.113404893^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^256^pi^2.808554559^2.693677867^2.676173087^0.009892655^0.095964564^0.114001803^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^256^pi^1.430398333^1.372042624^1.357308653^0.005299691^0.092043148^0.057603654^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^256^pi^1.430942238^1.372491416^1.357676424^0.005307670^0.093175242^0.057697936^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^256^pi^1.430761335^1.372430677^1.357649148^0.005311323^0.093042498^0.057545443^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^256^pi^1.429682018^1.371221870^1.356390768^0.005304974^0.091427920^0.057659316^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^256^pi^0.729374566^0.699175072^0.688973897^0.005263183^0.064230379^0.029514064^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^256^pi^0.727143367^0.696220067^0.685738950^0.005588902^0.063835946^0.030261602^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^256^pi^0.725963124^0.695582259^0.685434148^0.005260178^0.062795599^0.029748790^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^256^pi^0.733135931^0.702695169^0.692155002^0.005570003^0.069959464^0.029825079^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^256^pi^0.485451443^0.464477980^0.458694778^0.003961280^0.044635848^0.020026385^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^256^pi^0.483506847^0.462878443^0.457050524^0.004083407^0.043657038^0.019987687^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^256^pi^0.488617741^0.467915508^0.462173240^0.004045149^0.047133551^0.020157272^1.87300142e-09
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^256^pi^0.484289819^0.463634813^0.457948255^0.004040302^0.044752167^0.020016688^1.87300142e-09
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^512^pi^90.540367325^86.931406269^86.774263147^0.157070932^0.000054813^3.603562333^4.61222283e-10
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^512^pi^90.460911052^86.849410393^86.693693338^0.155645630^0.000055149^3.606173287^4.61222283e-10
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^512^pi^90.498077916^86.885926143^86.729146255^0.156704291^0.000057247^3.606769327^4.61222283e-10
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^1^512^pi^91.369465657^87.745214608^87.589465507^0.155673879^0.000055266^3.619019903^4.61222283e-10
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^512^pi^43.874157935^42.088780586^42.018800592^0.069869361^0.000080170^1.779413255^4.61222283e-10
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^512^pi^43.914250111^42.130233961^42.060718344^0.069409384^0.000080317^1.778118431^4.61222283e-10
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^512^pi^43.982635455^42.195870528^42.126141583^0.069619035^0.000086340^1.780795371^4.61222283e-10
+srun: warning: can't run 1 processes on 2 nodes, setting nnodes to 1
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+1^4^512^pi^43.921792227^42.137161687^42.067532460^0.069523924^0.000082697^1.778840395^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^512^pi^22.407994106^21.495582449^21.439423477^0.040375737^0.854587782^0.908971982^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^512^pi^22.415403427^21.502269009^21.445828613^0.040728242^0.831955018^0.909619012^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^512^pi^22.419445810^21.506817361^21.450158874^0.040330753^0.833125233^0.908846237^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+2^4^512^pi^22.409140366^21.493881217^21.437847381^0.040771507^0.807667355^0.911865691^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^512^pi^11.470232169^11.003340820^10.962996813^0.024799791^0.781604928^0.464555861^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^512^pi^11.837983733^11.231003815^10.935794658^0.024783701^1.009945889^0.604106782^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^512^pi^11.413705909^10.947766845^10.907280244^0.023557369^0.723678255^0.463713573^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+4^4^512^pi^11.399335608^10.932497537^10.874712983^0.087926602^0.643349029^0.464279002^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^512^pi^5.825162538^5.587554942^5.545800627^0.025876880^0.555331542^0.236350604^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^512^pi^5.828576899^5.590275335^5.548417780^0.025440535^0.558107962^0.237002868^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^512^pi^5.899004534^5.659890569^5.618152142^0.026531293^0.623449253^0.237845548^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+8^4^512^pi^5.819063385^5.581808730^5.540040770^0.025979032^0.550499326^0.235999916^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^512^pi^3.904721795^3.744842718^3.719581526^0.017907757^0.411703257^0.158884868^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^512^pi^3.906863848^3.745656105^3.720567966^0.018193105^0.410343131^0.160237394^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^512^pi^3.916164297^3.756043816^3.729854180^0.018538882^0.419730442^0.158968326^4.61222283e-10
+procs^threads^N^L^total^loop^calc^pack^mpi^init^max_err
+12^4^512^pi^3.904645143^3.745355532^3.719280474^0.018299574^0.408806649^0.158329682^4.61222283e-10
